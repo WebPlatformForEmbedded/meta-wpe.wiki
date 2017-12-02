@@ -22,5 +22,5 @@ To support different versions of OpenEmbedded, please find the respective branch
 
 ## Tutorials
 
-Raspberry PI based systems can be found <here>
-Linaro based systems can be found <here>
+Raspberry PI based systems can be found https://github.com/WebPlatformForEmbedded/meta-wpe/wiki/Raspberry-PI
+Linaro/96boards based systems can be found https://github.com/WebPlatformForEmbedded/meta-wpe/wiki/96boards
