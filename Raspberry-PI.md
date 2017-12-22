@@ -59,6 +59,16 @@ To flash the sdimg on the sd card:
 `$ sudo dd if=tmp/deploy/images/raspberrypi3/wpe-westeros-image-raspberrypi3.rpi-sdimg of=/dev/sdX`
 
 
+# Image without Wayland
+
+Optionally it is possible to use the RPI directly on top of RPI userland for the EGL. To achieve this add the following lines to the local config:
+
+```
+WPE_BACKEND = "rpi"
+WPE_PLATFORM = "gst_gl"
+NETFLIX_BACKEND = "rpi"
+DISTRO_FEATURES_remove = "wayland"
+```
 
 # Optional settings
 
