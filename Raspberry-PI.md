@@ -65,7 +65,7 @@ Optionally it is possible to use the RPI directly on top of RPI userland for the
 
 ```
 WPE_BACKEND = "rpi"
-WPE_PLATFORM = "gst_gl"
+WPE_PLATFORM = "rpi"
 NETFLIX_BACKEND = "rpi"
 DISTRO_FEATURES_remove = "wayland"
 ```
