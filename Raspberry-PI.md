@@ -1,6 +1,8 @@
 # Setup
 Note: You only need this if you do not have an existing OpenEmbedded Yocto environment.
 
+Make sure you [install the `repo` command by Google](https://source.android.com/setup/downloading#installing-repo) first. 
+
 create a workspace for your yocto build:
 
 `$ mkdir -p rpi-yocto`
