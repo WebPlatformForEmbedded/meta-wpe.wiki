@@ -71,8 +71,8 @@ To flash the sdimg on the sd card:
 Optionally it is possible to use the RPI directly on top of RPI userland for the EGL. To achieve this add the following lines to the local config:
 
 ```
-WPE_BACKEND = "rpi"
-WPE_PLATFORM = "rpi"
+WPE_BACKEND = "rpi libinput"
+WPE_PLATFORM = "egl"
 NETFLIX_BACKEND = "rpi"
 DISTRO_FEATURES_remove = "wayland"
 ```
