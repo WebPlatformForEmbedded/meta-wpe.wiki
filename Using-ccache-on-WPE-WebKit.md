@@ -62,7 +62,7 @@ index fcfd5dda4f..589b515284 100644
 ```
 
 
-This together with the latest change e6f7bca54b20879de9302c886c8f9f736b031550 meta-wpe will enable WPE WebKit to leverage the ccache. Mind you, first build will still take time and when there are big deltas on WPE this will void the cache a bit. But once you have the first build done, rebuilding should take less then a few minutes. 
+This together with the latest change https://github.com/WebPlatformForEmbedded/meta-wpe/commit/e6f7bca54b20879de9302c886c8f9f736b031550 meta-wpe will enable WPE WebKit to leverage the ccache. Mind you, first build will still take time and when there are big deltas on WPE this will void the cache a bit. But once you have the first build done, rebuilding should take less then a few minutes. 
 
 
 With those changes rebuild times vary, for me they've been between 20m to a few minutes dependent on the changes/delta en cache hit. To verify your ccache is being used:
