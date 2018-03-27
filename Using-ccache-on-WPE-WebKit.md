@@ -59,6 +59,16 @@ index fcfd5dda4f..589b515284 100644
           -DCMAKE_INSTALL_PREFIX:PATH=${prefix} \
           -DCMAKE_INSTALL_BINDIR:PATH=${@os.path.relpath(d.getVar('bindir'), d.getVar('prefix'))} \
           -DCMAKE_INSTALL_SBINDIR:PATH=${@os.path.relpath(d.getVar('sbindir'), d.getVar('prefix'))} \
+diff --git a/meta/conf/bitbake.conf b/meta/conf/bitbake.conf
+index 71f0b0a..8325fd4 100644
+--- a/meta/conf/bitbake.conf
++++ b/meta/conf/bitbake.conf
+@@ -443,7 +443,7 @@ export PATH
+ CCACHE ??= ""
+ # Disable ccache explicitly if CCACHE is null since gcc may be a symlink
+ # of ccache some distributions (e.g., Fedora 17).
+-export CCACHE_DISABLE ??= "${@[0,1][d.getVar('CCACHE', True) == '']}"
++#export CCACHE_DISABLE ??= "${@[0,1][d.getVar('CCACHE', True) == '']}"
 ```
 
 
