@@ -59,6 +59,10 @@ Build WPE with Westeros Compositor:
 
 `$ bitbake wpe-westeros-image`
 
+Or build WPE with full screen EGL:
+
+`$ bitbake wpe-eglfs-image`
+
 # Install
 
 To flash the sdimg on the sd card:
