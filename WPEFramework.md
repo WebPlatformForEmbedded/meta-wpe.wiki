@@ -183,6 +183,75 @@ There are a few nifty features:
 * Allows you to see snapshots straight from the UI (useful for remote debugging)
 
 
+## Configuration
+
+The WPEFramework and each Plugin generates a json based configuration file that is stored in 
+
+```
+/etc/WPEFramework
+```
+
+Each plugin has its own configuration file in:
+
+```
+/etc/WPEFramework/plugin/<pluginname>
+```
+
+For example for the WebKitBrowser plugin the configuration looks like this:
+
+```
+{
+ "locator":"libWPEFrameworkWebKitBrowser.so",
+ "classname":"WebKitBrowser",
+ "precondition":[
+  "Graphics",
+  "WebSource"
+ ],
+ "autostart":true,
+ "configuration":{
+  "url":"http://127.0.0.1:8080",
+  "useragent":"Mozilla/5.0 (Macintosh, Intel Mac OS X 10_11_4) AppleWebKit/602.1.28+ (KHTML, like Gecko) Version/9.1 Safari/601.5.17 WPE-Reference",
+  "injectedbundle":"libWPEInjectedBundle.so",
+  "transparent":false,
+  "compositor":"noaa",
+  "inspector":"0.0.0.0:9998",
+  "fps":true,
+  "cursor":false,
+  "touch":false,
+  "msebuffers":"audio:2m,video:15m,text:1m",
+  "memoryprofile":"128m",
+  "memorypressure":"databaseprocess:50m,networkprocess:80m,webprocess:250m,rpcprocess:80m",
+  "mediadiskcache":false,
+  "diskcache":"512m",
+  "xhrcache":true
+ }
+}
+```
+
+Do not change the stuff above the configuration tag, unless you know what you are doing. But there are a few usefull values we should cover here. 
+
+#### WebKitBrowser configuration
+
+```
+`url`            Sets the default URL to be launched when starting WPE WebKit
+`useragent`      Sets the user agent to be used within WPE WebKit
+`injectedbundle` Sets the .so injected bundle to be loaded when starting WPE WebKit
+`transparent`    Switches the default WebKit background to be transparent or not
+`compositor`     Is by default set to NOAA to turn off AA in Cairo
+`inspector`      The default binding address for the WebInspector
+`fps`            Turns on the FPS counter with WebKit (allows you to retrieve FPS count on the webAPI)
+`touch`          Enables RPI touch features in WebKit
+`msebuffers`     Configures the MSE playback buffers
+`memoryprofile`  Sets the desired WebKit memory profile to run on
+`memorypressure` Sets the WebKit memory limits
+`mediadiskcacke` Enables the disk caching for media playback
+`diskcache`      Sets the limit of the disk cache
+`xhrcache`       Enables the XHR request caching
+```
+
+Note some values of the WebKit configuration can also be set at built time, for example for the default start url:
+[https://github.com/WebPlatformForEmbedded/meta-wpe/blob/master/recipes-wpe/wpeframework/wpeframework-plugins_git.bb#L16-L24](https://github.com/WebPlatformForEmbedded/meta-wpe/blob/master/recipes-wpe/wpeframework/wpeframework-plugins_git.bb#L16-L24)
+
 
 # Additional documentation
 
