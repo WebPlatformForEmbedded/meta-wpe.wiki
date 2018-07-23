@@ -18,22 +18,17 @@ Fetch and sync all repositories:
 # Build
 Initiate OE by invoking the oe init script:
 
-`$ source poky/oe-init-build-env rpi-ml-build`
+`source poky/oe-init-build-env rpi-ml-build`
 
 Add bb layers:
 
-```
-$ bitbake-layers add-layer ../meta-openembedded/meta-oe
-
-$ bitbake-layers add-layer ../meta-openembedded/meta-python
-
-$ bitbake-layers add-layer ../meta-openembedded/meta-multimedia
-
-$ bitbake-layers add-layer ../meta-openembedded/meta-networking
-
-$ bitbake-layers add-layer ../meta-raspberrypi
-
-$ bitbake-layers add-layer ../meta-wpe
+``` shell
+bitbake-layers add-layer ../meta-openembedded/meta-oe
+bitbake-layers add-layer ../meta-openembedded/meta-python
+bitbake-layers add-layer ../meta-openembedded/meta-multimedia
+bitbake-layers add-layer ../meta-openembedded/meta-networking
+bitbake-layers add-layer ../meta-raspberrypi
+bitbake-layers add-layer ../meta-wpe
 ```
 
 
