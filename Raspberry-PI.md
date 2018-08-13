@@ -54,7 +54,7 @@ To set a different GCC e.g. 6.3:
 
 `GCCVERSION = "6.%"`
 
-Build WPE with Westeros Compositor:
+Build WPE with Westeros Compositor (DISTRO_FEATURES_append = " wayland" required):
 
 `$ bitbake wpe-westeros-image`
 
