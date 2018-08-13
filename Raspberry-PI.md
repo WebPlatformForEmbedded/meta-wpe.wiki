@@ -20,6 +20,10 @@ Initiate OE by invoking the oe init script:
 
 `source poky/oe-init-build-env rpi-ml-build`
 
+or at least for Morty build
+
+`source openembedded-core/oe-init-build-env rpi-ml-build`
+
 Add bb layers:
 
 ``` shell
