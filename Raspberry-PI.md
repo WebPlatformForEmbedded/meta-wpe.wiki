@@ -9,7 +9,7 @@ create a workspace for your yocto build:
 
 Inside the newly created directory, initiate the repository
 
-`$ repo init -u ssh://git@github.com/WebPlatformForEmbedded/meta-wpe.git -b master -m tools/manifests/rpi-yocto.xml`
+`$ repo init -u ssh://git@github.com/WebPlatformForEmbedded/meta-wpe.git -b morty -m tools/manifests/rpi-yocto.xml`
 
 Fetch and sync all repositories:
 
